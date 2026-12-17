@@ -1,0 +1,1 @@
+[{ "relation": ["delegate_permission/common.handle_all_urls"], "target": { "namespace": "android_app", "package_name": "by.cecuxo.raspisanie", "sha256_cert_fingerprints": ["31:7A:86:EB:B1:1A:C2:43:0D:E3:9F:6F:76:A4:0E:A0:82:AE:95:C9:D7:5D:B5:3A:42:A3:8B:05:48:6E:02:CC"] } }]
